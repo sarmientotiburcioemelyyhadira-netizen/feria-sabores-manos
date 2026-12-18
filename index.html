@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feria Sabores y Manos - Lima | Inicio</title>
+  <meta name="description" content="Feria de emprendimientos Sabores y Manos - Lima. Sábado 20 de diciembre del 2026, Parque Kennedy, Miraflores.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__inner">
+      <a href="index.html" class="logo" aria-label="Sabores y Manos - Inicio">
+        <span class="logo__icono" aria-hidden="true">🍲</span>
+        <span class="logo__texto">Sabores y Manos</span>
+      </a>
+
+      <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="index.html" class="nav__enlace nav__enlace--activo">Inicio</a></li>
+          <li><a href="programa.html" class="nav__enlace">Programa e Inscripción</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="contenedor hero__contenido">
+        <p class="hero__etiqueta">Feria de emprendimientos locales</p>
+        <h1 class="hero__titulo">Feria Sabores y Manos - Lima</h1>
+        <p class="hero__proposito">
+          Un espacio para apoyar a emprendedores locales, celebrar lo hecho a mano
+          y compartir lo mejor de nuestra creatividad y tradición.
+        </p>
+
+        <ul class="hero__datos">
+          <li><span aria-hidden="true">📅</span> Sábado 20 de diciembre del 2026</li>
+          <li><span aria-hidden="true">📍</span> Parque Kennedy, Miraflores, Lima</li>
+        </ul>
+
+        <a href="programa.html" class="boton boton--primario">Ver programa e inscribirme</a>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE 2 COLUMNAS (FLEXBOX) -->
+    <section class="seccion">
+      <div class="contenedor dos-columnas">
+        <div class="dos-columnas__texto">
+          <h2 class="seccion__titulo">Una feria hecha con el corazón</h2>
+          <p>
+            <strong>Sabores y Manos</strong> nace del encuentro entre quienes crean con sus
+            propias manos: reposteros, artesanos, cultivadores y soñadores. Cada puesto
+            cuenta una historia y cada producto lleva parte de su creador.
+          </p>
+          <p>
+            El objetivo es simple y potente: <strong>apoyar a emprendedores locales</strong>
+            de Lima, darles un espacio visible para mostrar y vender su trabajo, y acercar
+            a los vecinos a productos auténticos, hechos con dedicación y sin intermediarios.
+          </p>
+          <p>
+            Te esperamos en el corazón de Miraflores para compartir una jornada de sabores,
+            arte y comunidad. Ven con tu familia y amigos, y llévate un pedacito de Lima
+            hecha a mano.
+          </p>
+        </div>
+
+        <div class="dos-columnas__imagen">
+          <img
+            src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80"
+            alt="Personas visitando puestos de una feria de emprendimientos al aire libre"
+            loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA (CSS GRID) -->
+    <section class="seccion seccion--alt">
+      <div class="contenedor">
+        <h2 class="seccion__titulo seccion__titulo--centrado">Emprendimientos destacados</h2>
+        <p class="seccion__subtitulo">
+          Conoce a tres de los emprendimientos que serán parte de esta edición.
+        </p>
+
+        <div class="galeria">
+          <article class="tarjeta">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80"
+              alt="Postres peruanos artesanales de Dulce Tradición"
+              loading="lazy">
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__titulo">Dulce Tradición</h3>
+              <p class="tarjeta__descripcion">Postres peruanos caseros con recetas familiares.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img
+              src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=80"
+              alt="Cerámica artesanal de Manos de Barro"
+              loading="lazy">
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__titulo">Manos de Barro</h3>
+              <p class="tarjeta__descripcion">Cerámica artesanal modelada y pintada a mano.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img
+              src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=80"
+              alt="Plantas y productos naturales de Verde Vivo"
+              loading="lazy">
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__titulo">Verde Vivo</h3>
+              <p class="tarjeta__descripcion">Plantas de interior y productos naturales para el hogar.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="galeria__cta">
+          <a href="programa.html" class="boton boton--primario">Ver programa e inscribirme</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="contenedor pie__inner">
+      <div class="pie__marca">
+        <span class="logo__icono" aria-hidden="true">🍲</span>
+        <span><strong>Sabores y Manos</strong> - Lima</span>
+      </div>
+      <p class="pie__texto">
+        Sábado 20 de diciembre del 2026 · Parque Kennedy, Miraflores, Lima
+      </p>
+      <p class="pie__copy">&copy; 2026 Feria Sabores y Manos. Hecho con dedicación para emprendedores locales.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

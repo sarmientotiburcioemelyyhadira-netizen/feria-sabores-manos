@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feria Sabores y Manos - Lima | Programa e Inscripción</title>
+  <meta name="description" content="Programa de actividades e inscripción para la Feria Sabores y Manos - Lima.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__inner">
+      <a href="index.html" class="logo" aria-label="Sabores y Manos - Inicio">
+        <span class="logo__icono" aria-hidden="true">🍲</span>
+        <span class="logo__texto">Sabores y Manos</span>
+      </a>
+
+      <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="index.html" class="nav__enlace">Inicio</a></li>
+          <li><a href="programa.html" class="nav__enlace nav__enlace--activo">Programa e Inscripción</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ENCABEZADO DE PÁGINA -->
+    <section class="hero hero--compacto">
+      <div class="contenedor hero__contenido">
+        <p class="hero__etiqueta">Programa e inscripción</p>
+        <h1 class="hero__titulo">Vive la feria actividad por actividad</h1>
+        <p class="hero__proposito">
+          Sábado 20 de diciembre del 2026 · Parque Kennedy, Miraflores, Lima
+        </p>
+      </div>
+    </section>
+
+    <!-- TABLA DE ACTIVIDADES -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Programa del día</h2>
+        <p class="seccion__subtitulo">
+          Tres actividades imperdibles junto a los emprendimientos de la feria.
+        </p>
+
+        <div class="tabla-responsive">
+          <table class="tabla">
+            <caption class="tabla__caption">
+              Actividades de la Feria Sabores y Manos - Lima
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Actividad</th>
+                <th scope="col">Hora</th>
+                <th scope="col">Emprendimiento responsable</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Taller de Postres Peruanos</td>
+                <td>10:00 am</td>
+                <td>Dulce Tradición</td>
+              </tr>
+              <tr>
+                <td>Demostración de Cerámica</td>
+                <td>12:00 pm</td>
+                <td>Manos de Barro</td>
+              </tr>
+              <tr>
+                <td>Charla de Plantas en Casa</td>
+                <td>3:00 pm</td>
+                <td>Verde Vivo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO DE INSCRIPCIÓN -->
+    <section class="seccion seccion--alt">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Inscríbete</h2>
+        <p class="seccion__subtitulo">
+          Reserva tu lugar en la actividad que más te interese. ¡Cupos limitados!
+        </p>
+
+        <form class="formulario" id="formulario-inscripcion" >
+          <div class="campo">
+            <label for="nombre">Nombre completo <span class="requerido" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ej. María Quispe"
+              required
+              minlength="2"
+              autocomplete="name">
+            <small class="campo__ayuda">Obligatorio.</small>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico <span class="requerido" aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="Ej. maria@correo.com"
+              required
+              autocomplete="email">
+            <small class="campo__ayuda">Obligatorio. Ingresa un correo válido.</small>
+          </div>
+
+          <div class="campo">
+            <label for="actividad">Actividad</label>
+            <select id="actividad" name="actividad" required>
+              <option value="" selected disabled>Seleccione una actividad</option>
+              <option value="Taller de Postres Peruanos">Taller de Postres Peruanos - 10:00 am</option>
+              <option value="Demostración de Cerámica">Demostración de Cerámica - 12:00 pm</option>
+              <option value="Charla de Plantas en Casa">Charla de Plantas en Casa - 3:00 pm</option>
+            </select>
+            <small class="campo__ayuda">Elige la actividad a la que deseas asistir.</small>
+          </div>
+
+          <button type="submit" class="boton boton--primario boton--ancho">Inscribirme</button>
+
+          <p class="formulario__mensaje" id="mensaje-confirmacion" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <div class="contenedor pie__inner">
+      <div class="pie__marca">
+        <span class="logo__icono" aria-hidden="true">🍲</span>
+        <span><strong>Sabores y Manos</strong> - Lima</span>
+      </div>
+      <p class="pie__texto">
+        Sábado 20 de diciembre del 2026 · Parque Kennedy, Miraflores, Lima
+      </p>
+      <p class="pie__copy">&copy; 2026 Feria Sabores y Manos. Hecho con dedicación para emprendedores locales.</p>
+    </div>
+  </footer>
+
+ <script src="script.js"></script>
+</body>
+</html>
